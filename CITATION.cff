@@ -4,6 +4,8 @@ title: "VODIWABEKA toolkit: data-driven condition monitoring and predictive main
 type: software
 version: 1.0.0
 date-released: "2026-12-04"
+doi: "10.5281/zenodo.24833719"
+repository-code: "https://github.com/edwingamboa/vodiwabeka-toolkit"
 authors:
   - family-names: Gamboa
     given-names: Edwin

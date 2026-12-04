@@ -267,5 +267,6 @@ delays (full list: `monitoring.LIMITATIONS`).
 
 ## Citation and license
 
-Please cite this software via [CITATION.cff](CITATION.cff) (Zenodo DOI to follow).
+Please cite this software via [CITATION.cff](CITATION.cff) or its Zenodo DOI
+[10.5281/zenodo.24833719](https://doi.org/10.5281/zenodo.24833719) (all versions; v1.0.0: [10.5281/zenodo.24833720](https://doi.org/10.5281/zenodo.24833720)).
 Code: MIT License, see [LICENSE](LICENSE). Data are distributed separately under their own licenses.
