@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vodiwabeka"
+version = "1.0.0"
+description = "Data-driven condition monitoring and predictive maintenance for aeration systems in wastewater treatment plants"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Edwin Gamboa" }]
+dependencies = ["numpy>=1.26", "pandas>=2.2"]
+
+[project.optional-dependencies]
+# versions used for the paper results are listed in README
+forecasting = ["lightgbm>=4.7", "scikit-learn>=1.9", "skforecast>=0.23,<0.24", "joblib>=1.4"]
+plot = ["matplotlib>=3.8"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

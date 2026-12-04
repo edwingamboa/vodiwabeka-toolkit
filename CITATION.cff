@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "VODIWABEKA toolkit: data-driven condition monitoring and predictive maintenance for aeration systems"
+type: software
+version: 1.0.0
+date-released: "2026-12-04"
+authors:
+  - family-names: Gamboa
+    given-names: Edwin
+    affiliation: "Ernst-Abbe-Hochschule Jena"
+    orcid: "https://orcid.org/0000-0002-5037-5279"
+license: MIT
+keywords:
+  - predictive maintenance
+  - aeration
+  - wastewater treatment
+  - machine learning
+  - time series
+abstract: >-
+  Toolkit developed in the project VODIWABEKA (Ernst-Abbe-Hochschule Jena; project lead
+  Prof. Dr.-Ing. Paul Engelke; funded by the Carl-Zeiss-Stiftung, CZS Forschungsstart) for data
+  preparation, sensor-quality monitoring, compressor-load forecasting, deviation monitoring and diffuser-cleaning event detection in WWTP aeration systems.
+references:
+  - type: dataset
+    title: "Aeration-system signals of a municipal WWTP: cleaned 15-minute dataset (48 signals, 2025)"
+    authors:
+      - family-names: Gamboa
+        given-names: Edwin
+        orcid: "https://orcid.org/0000-0002-5037-5279"
+    doi: "10.5281/zenodo.24832738"
+    license: CC-BY-4.0

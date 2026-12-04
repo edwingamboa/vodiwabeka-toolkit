@@ -1,0 +1,56 @@
+{
+  "title": "VODIWABEKA toolkit: data-driven condition monitoring and predictive maintenance for aeration systems",
+  "upload_type": "software",
+  "description": "Python toolkit developed in the project VODIWABEKA (Ernst-Abbe-Hochschule Jena; funded by the Carl-Zeiss-Stiftung, CZS Forschungsstart) for data preparation, sensor-quality monitoring, two-stage compressor-load forecasting, deviation monitoring and diffuser-cleaning event detection in aeration systems of wastewater treatment plants.",
+  "creators": [
+    {
+      "name": "Gamboa, Edwin",
+      "affiliation": "Ernst-Abbe-Hochschule Jena",
+      "orcid": "0000-0002-5037-5279"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Engelke, Paul",
+      "affiliation": "Ernst-Abbe-Hochschule Jena",
+      "type": "ProjectLeader"
+    },
+    {
+      "name": "Ernst-Abbe-Hochschule Jena",
+      "type": "RightsHolder"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "predictive maintenance",
+    "aeration",
+    "wastewater treatment",
+    "machine learning",
+    "time series",
+    "forecasting"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24832738",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.34755267",
+      "relation": "isSupplementedBy",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1080/28375807.2026.2724252",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/IC3IT69043.2026.11567578",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Funded by the Carl-Zeiss-Stiftung (CZS Forschungsstart). Project lead: Prof. Dr.-Ing. Paul Engelke."
+}

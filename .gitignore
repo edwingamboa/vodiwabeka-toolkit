@@ -1,0 +1,19 @@
+# raw / private data never goes into the repository
+data/
+*.csv
+!tests/fixtures/*.csv
+
+# environments, caches, outputs
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+outputs/
+.DS_Store
+
+# models written by notebooks/examples
+*.joblib
