@@ -259,7 +259,7 @@ delays (full list: `monitoring.LIMITATIONS`).
 ## Related publications
 
 - E. Gamboa, M. Gießler, P. Engelke, "Predictive Maintenance for Aeration in Wastewater Treatment:
-  Practices and Opportunities," IC3IT 2025, IEEE, 2026, doi:10.1109/IC3IT69043.2026.11567578.
+  Practices and Opportunities," IC3IT’26, Hammamet, Tunisia, IEEE, 2026, doi:10.1109/IC3IT69043.2026.11567578.
 - E. Gamboa, M. Gießler, P. Engelke, "Keeping Things Flowing: Machine Learning for Multi-Sensor
   Quality in Aeration Systems," *Digital Water* 4(1), 2724252, 2026, doi:10.1080/28375807.2026.2724252.
 - E. Gamboa, M. Gießler, P. Engelke, "Reading the Signals of Aeration: Two-Stage Forecasting of a
